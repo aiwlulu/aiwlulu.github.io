@@ -11,7 +11,7 @@ import path from 'node:path';
 import { codeBar, joinLines } from '../src/scripts/code-block.js';
 import { splitAttribution } from '../src/scripts/quote.js';
 
-const SITE = 'https://aiwlulu.github.io';
+const SITE = 'https://aiwlulu.com';
 const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : path.join(dir, e.name)));
 let changed = 0;
 let quotes = 0;

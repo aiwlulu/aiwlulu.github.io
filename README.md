@@ -6,9 +6,9 @@
 
 ## 線上展示
 
-[過鹿人部落格（GitHub Pages）](https://aiwlulu.github.io)
+[過鹿人部落格](https://aiwlulu.com)
 
-網址加上 `?hour=18.2` 可以預覽任何時間的天色，例如[黃昏的首頁](https://aiwlulu.github.io/?hour=18.2)。
+網址加上 `?hour=18.2` 可以預覽任何時間的天色，例如[黃昏的首頁](https://aiwlulu.com/?hour=18.2)。
 
 ## 畫面
 
@@ -140,4 +140,4 @@ astro.config.mjs         網站設定與舊網址轉址
 
 ## 作者與聯絡
 
-過鹿人｜[GitHub @aiwlulu](https://github.com/aiwlulu)｜[關於過鹿人](https://aiwlulu.github.io/about/)
+過鹿人｜[GitHub @aiwlulu](https://github.com/aiwlulu)｜[關於過鹿人](https://aiwlulu.com/about/)

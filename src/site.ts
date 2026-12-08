@@ -5,7 +5,7 @@ export const SITE = {
   author: '過鹿人',
   tagline: '喜歡閱讀和學習',
   description: '過鹿人的部落格，記錄閱讀、學習與好用工具的心得：讀書筆記、TED 演講整理、截圖工具推薦，還有關於開始寫作的故事。',
-  url: 'https://aiwlulu.github.io',
+  url: 'https://aiwlulu.com',
   lang: 'zh-Hant-TW',
   github: 'https://github.com/aiwlulu',
   since: 2020,

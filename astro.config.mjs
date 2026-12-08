@@ -25,7 +25,7 @@ const redirects = {
 };
 
 export default defineConfig({
-  site: 'https://aiwlulu.github.io',
+  site: 'https://aiwlulu.com',
   trailingSlash: 'always',
   redirects,
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
