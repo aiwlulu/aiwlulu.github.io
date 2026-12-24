@@ -24,12 +24,16 @@
     "@fontsource-variable/chiron-goround-tc": "^5.3.1",
     "astro": "^7.4.13",
     "mermaid": "12.3.0",
-    "satori": "0.63.2",
+    "satori": "0.67.1",
     "sharp": "0.35.5"
   },
   "devDependencies": {
     "lucide-static": "^1.77.0",
     "pagefind": "1.6.0",
     "subset-font": "^2.9.0"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0"
   }
 }
